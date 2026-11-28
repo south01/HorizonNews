@@ -28,6 +28,10 @@
       "finance-news": {
         "threshold": 7.0,
         "topic_dedup": true
+      },
+      "world-news": {
+        "threshold": 7.0,
+        "topic_dedup": true
       }
     }
   },
@@ -157,6 +161,24 @@
             "tech-news",
             "finance-news"
           ]
+        },
+        {
+          "channel": "ClashReport",
+          "enabled": true,
+          "fetch_limit": 20,
+          "profile": "world-news"
+        },
+        {
+          "channel": "news_crypto",
+          "enabled": true,
+          "fetch_limit": 20,
+          "profile": "finance-news"
+        },
+        {
+          "channel": "WatcherGuru",
+          "enabled": true,
+          "fetch_limit": 20,
+          "profile": "finance-news"
         }
       ]
     }
@@ -167,9 +189,10 @@
   "digest": {
     "max_items": null,
     "profile_order": [
+      "world-news",
+      "finance-news",
       "tech-news",
-      "tech-blog",
-      "finance-news"
+      "tech-blog"
     ],
     "category_groups": {},
     "default_group": "other",
