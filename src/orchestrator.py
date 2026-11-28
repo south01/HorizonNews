@@ -294,6 +294,11 @@ class HorizonOrchestrator:
             self.console.print(
                 f"{self.icons['ai']} Analyzed {len(analyzed_items)} items with AI\n"
             )
+            for _it in analyzed_items:
+                _p = _it.processing
+                _prof = _p.classification.profile if _p and _p.classification else None
+                _sc = _p.analysis.score if _p and _p.analysis else None
+                self.console.print(f"   score {_sc} [{_prof}] {_it.source_type}: {(_it.title or '')[:70]}", markup=False)
 
             # 5. Filter, deduplicate, and balance the digest
             filtering_result = await self.select_digest_items(
