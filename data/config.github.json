@@ -26,11 +26,11 @@
         "topic_dedup": false
       },
       "finance-news": {
-        "threshold": 7.0,
+        "threshold": 5.0,
         "topic_dedup": true
       },
       "world-news": {
-        "threshold": 7.0,
+        "threshold": 5.0,
         "topic_dedup": true
       }
     }
@@ -123,6 +123,55 @@
         "enabled": false,
         "category": "linux-kernel",
         "profile": "tech-news"
+      },
+      {
+        "name": "BBC World",
+        "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+        "enabled": true,
+        "category": "world",
+        "profile": "world-news"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/xml/rss/all.xml",
+        "enabled": true,
+        "category": "world",
+        "profile": "world-news"
+      },
+      {
+        "name": "CNBC Top News",
+        "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114",
+        "enabled": true,
+        "category": "finance",
+        "profile": "finance-news"
+      },
+      {
+        "name": "CNBC Economy",
+        "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258",
+        "enabled": true,
+        "category": "finance",
+        "profile": "finance-news"
+      },
+      {
+        "name": "MarketWatch Top Stories",
+        "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
+        "enabled": true,
+        "category": "finance",
+        "profile": "finance-news"
+      },
+      {
+        "name": "FT Markets",
+        "url": "https://www.ft.com/markets?format=rss",
+        "enabled": true,
+        "category": "finance",
+        "profile": "finance-news"
+      },
+      {
+        "name": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+        "enabled": true,
+        "category": "central-bank",
+        "profile": "finance-news"
       }
     ],
     "reddit": {
@@ -179,6 +228,24 @@
           "enabled": true,
           "fetch_limit": 20,
           "profile": "finance-news"
+        },
+        {
+          "channel": "financialjuice",
+          "enabled": true,
+          "fetch_limit": 20,
+          "profile": "finance-news"
+        },
+        {
+          "channel": "Walter_Bloomberg",
+          "enabled": true,
+          "fetch_limit": 20,
+          "profile": "finance-news"
+        },
+        {
+          "channel": "insiderpaper",
+          "enabled": true,
+          "fetch_limit": 20,
+          "profile": "world-news"
         }
       ]
     }
