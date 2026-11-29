@@ -5,564 +5,533 @@ date: 2026-11-29
 lang: en
 ---
 
-> From 143 items, 23 important content pieces were selected
+> From 140 items, 22 important content pieces were selected
 
 ---
 
 **World News**
-1. [Duterte&\#x27;s ICC Trial Set to Open](#item-world-news-1) ⭐️ 7.0/10
-2. [Spain Holds Snap General Election](#item-world-news-2) ⭐️ 6.0/10
-3. [Taiwan&\#x27;s opposition keeps Taipei mayoralty](#item-world-news-3) ⭐️ 6.0/10
-4. [Myanmar air strikes kill dozens, including at a wedding venue](#item-world-news-4) ⭐️ 6.0/10
-5. [Pakistan Sends Troops to Saudi Arabia Amid Houthi Threat](#item-world-news-5) ⭐️ 6.0/10
-6. [Argentina&\#x27;s bid to block Falklands oil drilling rejected](#item-world-news-6) ⭐️ 5.0/10
+1. [Taiwan local election results](#item-world-news-1) ⭐️ 6.0/10
+2. [Switzerland Eases Arms Export Rules](#item-world-news-2) ⭐️ 6.0/10
+3. [Myanmar air raids reportedly kill at least 70 civilians](#item-world-news-3) ⭐️ 6.0/10
+4. [India Proposal to Expand Lok Sabha Seats](#item-world-news-4) ⭐️ 6.0/10
+5. [Duterte murder trial to revisit Philippine drug war violence](#item-world-news-5) ⭐️ 5.0/10
+6. [About 2,000 Migrants Arrive in Crete by Boat](#item-world-news-6) ⭐️ 5.0/10
 7. [Costa Rica Bars UN Rapporteur Francesca Albanese](#item-world-news-7) ⭐️ 5.0/10
-8. [Iran&\#x27;s Rial Hits 3 Million per US Dollar](#item-world-news-8) ⭐️ 5.0/10
-9. [Bosnia Expels Four Iranian Nationals](#item-world-news-9) ⭐️ 5.0/10
-10. [Two Killed in Bangladesh Violence Over Hasina Return Tensions](#item-world-news-10) ⭐️ 5.0/10
-11. [Did Iran use Starlink in attacks against US forces?](#item-world-news-11) ⭐️ 5.0/10
-12. [Russian strikes on Ukraine and claimed village capture](#item-world-news-12) ⭐️ 5.0/10
-13. [Saudi-led coalition strikes Houthi missile targets in Yemen](#item-world-news-13) ⭐️ 5.0/10
+8. [Spain&\#x27;s snap election and the far-right question](#item-world-news-8) ⭐️ 5.0/10
+9. [Netanyahu Proposes Rotating Premiership with Eisenkot](#item-world-news-9) ⭐️ 5.0/10
+10. [Settler assault on Spanish journalist in Jericho](#item-world-news-10) ⭐️ 5.0/10
+11. [Argentina loses bid to stop Falklands oil drilling](#item-world-news-11) ⭐️ 5.0/10
+12. [Ebola Deaths Pass 6,000 in DR Congo](#item-world-news-12) ⭐️ 5.0/10
+13. [France slips into recession as elections approach](#item-world-news-13) ⭐️ 5.0/10
+14. [Iran&\#x27;s rial falls to 3 million per US dollar](#item-world-news-14) ⭐️ 5.0/10
+15. [Israel: Eisenkot and Netanyahu Hold Unity Government Talks](#item-world-news-15) ⭐️ 5.0/10
+16. [Houthi Advance on Aden Threatens Yemen Aid Lifeline](#item-world-news-16) ⭐️ 5.0/10
 
 **Financial News**
-1. [FDIC Seizes United Fidelity Bank; First Citizens to Take Over Deposits](#item-finance-news-1) ⭐️ 6.0/10
-2. [Russian Strikes Reportedly Halt Ukraine&\#x27;s Steel Production](#item-finance-news-2) ⭐️ 6.0/10
-3. [Saudi-Led Strikes on Houthi Targets Amid Port Threats](#item-finance-news-3) ⭐️ 5.0/10
-4. [OPEC+ Expected to Hold Oil Output Steady](#item-finance-news-4) ⭐️ 5.0/10
-5. [Borrower Wins Back Student Loan Forgiveness Credit](#item-finance-news-5) ⭐️ 5.0/10
-6. [Supreme Court to Hear Challenge to Assault Weapons Bans](#item-finance-news-6) ⭐️ 5.0/10
-7. [Court Rejects Argentina&\#x27;s Bid to Halt Falklands Oil Drilling](#item-finance-news-7) ⭐️ 5.0/10
-8. [Iranian Army Reports Tanker Fire After Mine Strike Near Hormuz](#item-finance-news-8) ⭐️ 5.0/10
-9. [Saudi Civil Defense Warns of Potential Threat in Al Ahsa and Abqaiq](#item-finance-news-9) ⭐️ 5.0/10
-10. [Trump-Linked WLFI Token Falls About 50% Overnight](#item-finance-news-10) ⭐️ 5.0/10
+1. [FDIC Seizes United Fidelity Bank; First Citizens Takes Over](#item-finance-news-1) ⭐️ 6.0/10
+2. [Russian Strikes Halt Ukrainian Steel Production](#item-finance-news-2) ⭐️ 6.0/10
+3. [Iranian Army Reports Tanker Fire Near Strait of Hormuz](#item-finance-news-3) ⭐️ 6.0/10
+4. [OPEC+ Keeps Oil Output Targets Unchanged](#item-finance-news-4) ⭐️ 5.0/10
+5. [US Corn Growers Push for Year-Round E15 Fuel Sales](#item-finance-news-5) ⭐️ 5.0/10
+6. [Saudi Civil Defense Warns of Potential Threat in Eastern Province Areas](#item-finance-news-6) ⭐️ 5.0/10
 
 ---
 
 ## World News
 
 <a id="item-world-news-1"></a>
-### [Duterte&\#x27;s ICC Trial Set to Open](https://www.aljazeera.com/news/2026/11/29/philippine-families-seek-justice-as-dutertes-icc-trial-set-to-open?traffic_source=rss) ⭐️ 7.0/10
+### [Taiwan local election results](https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&amp;at_campaign=rss) ⭐️ 6.0/10
 
-Former Philippine president Rodrigo Duterte is due at the International Criminal Court for the first day of his trial on crimes against humanity linked to his government&\#x27;s deadly anti-drug crackdown. The source report, from Al Jazeera, frames the trial as a chance for families of victims to seek accountability, but the excerpt provides no details of charges, the opening date, or statements from prosecutors, the defense, or families.
+According to a BBC World report, Taiwan&\#x27;s opposition kept the Taipei mayoralty against a candidate described as a critic of Beijing. The ruling Democratic Progressive Party \(DPP\), which Beijing views as separatist, won in other areas considered opposition strongholds. The supplied text does not give vote margins or candidate names.
 
-rss · Al Jazeera · Nov 29, 10:15
+rss · BBC World · Nov 29, 02:17
 
-**「Background」** On 23 April 2026, the International Criminal Court&\#x27;s Pre-Trial Chamber I confirmed three counts of crimes against humanity against Duterte and sent the case to trial, and in May 2026 the court set 30 November 2026 as the trial&\#x27;s opening date.
+**「Background」** Taiwan&\#x27;s local elections in late November 2026 were closely watched by Beijing, which claims the self-ruled island. The ruling Democratic Progressive Party conceded Taipei but won nine of the island&\#x27;s 22 cities and counties, leaving the China-friendly opposition party on weaker footing.
 
-**「Why it matters」** The trial is the first major international court proceeding over the killings in the Philippine drug war, which victims&\#x27; families have long said went unpunished.
+**「Why it matters」** The result is a local election outcome, so it does not by itself change national leadership or cross-Strait policy.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.icc-cpi.int/news/duterte-case-trial-open-30-november-2026">Duterte case: Trial to open on 30 November 2026 ...</a></li>
-<li><a href="https://www.icc-cpi.int/philippines/duterte">Duterte | International Criminal Court</a></li>
+<li><a href="https://www.bloomberg.com/graphics/2026-taiwan-local-election-results/">Taiwan Election Results: DPP Wins Deal Setback to Xi’s ...</a></li>
+<li><a href="https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html">A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election</a></li>
+<li><a href="https://www.latimes.com/world-nation/story/2026-11-28/taiwans-opposition-keeps-control-of-taipei-in-local-elections-closely-watched-by-china">Taiwan&#x27;s opposition keeps control of Taipei in local ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Philippines`, `#Rodrigo Duterte`, `#International Criminal Court`, `#crimes against humanity`, `#war on drugs`, `#trial`, `#accountability`, `#Al Jazeera`
+**Tags**: `#Taiwan`, `#Taipei`, `#local elections`, `#DPP`, `#cross-strait relations`, `#China`, `#election results`
 
 ---
 
 <a id="item-world-news-2"></a>
-### [Spain Holds Snap General Election](https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&amp;at_campaign=rss) ⭐️ 6.0/10
+### [Switzerland Eases Arms Export Rules](https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&amp;at_campaign=rss) ⭐️ 6.0/10
 
-Spaniards are voting in a snap general election that Prime Minister Pedro Sánchez called after parliament rejected his planned changes to the country&\#x27;s housing laws. According to one report, final polls put the conservative PP and far-right Vox above the 176-seat majority, and the BBC describes the race as tight.
+Swiss voters approved a reform of the War Materiel Act on Sunday, easing strict arms export and re-export rules for 36 Western partner states, according to the BBC. The change would allow sales even to countries that are at war, but opponents say it threatens Switzerland&\#x27;s neutrality. Ukraine remains excluded.
 
-rss · BBC World · Nov 29, 08:04
+rss · BBC World · Nov 29, 14:09
 
-**「Background」** Sánchez called the snap vote in early October 2026 after Parliament rejected emergency housing measures from his minority government, which The Guardian said right-wing parties had blocked. Al Jazeera reported the vote was set for 29 November.
+**「Background」** Switzerland&\#x27;s parliament amended its war materiel rules after Russia&\#x27;s war against Ukraine worsened security in Europe, so the Federal Council could respond to new challenges. The government says supplies to partner states continue only where Swiss neutrality law permits.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.theguardian.com/world/2026/oct/05/spain-prime-minister-pedro-sanchez-snap-election-housing-crisis">Spain ’s PM Pedro Sánchez calls snap election after housing law ...</a></li>
-<li><a href="https://www.aljazeera.com/news/2026/10/5/spanish-prime-minister-pedro-sanchez-announces-snap-election">Spain ’s Pedro Sanchez announces snap election amid housing crisis</a></li>
+<li><a href="https://www.seco.admin.ch/en/referendum-wma">Vote on the amendment to the War Material Act</a></li>
+<li><a href="https://www.admin.ch/en/amendment-to-the-war-materiel-act">Amendment to the War Materiel Act - Der Bundesrat admin.ch</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Spain`, `#general election`, `#Pedro Sánchez`, `#snap election`, `#housing policy`, `#European politics`, `#BBC World`
+**Tags**: `#Switzerland`, `#arms exports`, `#neutrality`, `#defence policy`, `#government decision`, `#BBC World`
 
 ---
 
 <a id="item-world-news-3"></a>
-### [Taiwan&\#x27;s opposition keeps Taipei mayoralty](https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&amp;at_campaign=rss) ⭐️ 6.0/10
+### [Myanmar air raids reportedly kill at least 70 civilians](https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss) ⭐️ 6.0/10
 
-According to a BBC World report, Taiwan&\#x27;s opposition kept the Taipei mayoralty in local elections, defeating a candidate that Beijing views as a critic. The ruling Democratic Progressive Party \(DPP\), which Beijing regards as separatist, won in other areas considered opposition strongholds. The available excerpt gives no dates, candidate names or vote margins, so these details are unconfirmed.
+Al Jazeera reports that Myanmar military air raids reportedly killed at least 70 civilians, including children, hitting a wedding venue, residential areas and a school during several days of attacks across the country. The supplied report does not give specific dates or locations, or an independent casualty count, so the death toll is unverified.
 
-rss · BBC World · Nov 29, 02:17
+rss · Al Jazeera · Nov 29, 17:32
 
-**「Background」** Taipei, Taiwan&\#x27;s capital with about 2.5 million people, has directly elected its mayor since 1994, and the city is the core of the island&\#x27;s largest metropolitan area. The Independent reported that the ruling DPP lost the closely watched Taipei race but made gains in other local contests.
-
-**「Impact」** According to Bloomberg, the results were a setback for Taiwan&\#x27;s China-friendly opposition and complicate Beijing&\#x27;s push to bring the island under its control, while the ruling DPP won 10 of 22 mayoral and county races, its best result in a decade.
+**「Background」** The reported strikes hit a wedding venue in Moe Bye district in the north-east, according to The Guardian, and a school in the Muway region, according to a separate video report. The death toll of more than 70 comes from opposition groups, a rescue official and media reports, and AFP could not independently verify the witness video from the Moe Bye attack.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/2026_Taipei_City_local_election">2026 Taipei City local election - Wikipedia</a></li>
-<li><a href="https://www.independent.co.uk/asia/east-asia/taiwan-election-taipei-mayor-puma-shen-results-b3093381.html">Taiwan’s China-friendly opposition fends off Beijing critic ...</a></li>
-<li><a href="https://www.bloomberg.com/graphics/2026-taiwan-local-election-results/">Taiwan Election Results : DPP Wins Deal Setback to Xi’s Unification...</a></li>
-<li><a href="https://www.hindustantimes.com/world-news/taiwans-ruling-party-secures-decade-best-result-in-local-polls-opposition-retains-taipei-what-it-means-for-china-101795934188347.html">Taiwan &#x27;s ruling party secures decade-best result in local polls...</a></li>
+<li><a href="https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens">Myanmar military airstrikes on wedding and market... | The Guardian</a></li>
+<li><a href="https://www.youtube.com/watch?v=PF0kAv2tmLY">Myanmar military air strikes kill dozens in attacks on wedding and...</a></li>
+<li><a href="https://www.nbcnews.com/world/myanmar/myanmar-opposition-groups-military-airstrikes-rcna611763">Myanmar opposition groups report more than 70 killed in military ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Taiwan`, `#Taipei`, `#local elections`, `#DPP`, `#cross-strait relations`, `#China`, `#election results`, `#BBC World`
+**Tags**: `#Myanmar`, `#airstrikes`, `#civilian casualties`, `#military`, `#humanitarian`, `#Al Jazeera`
 
 ---
 
 <a id="item-world-news-4"></a>
-### [Myanmar air strikes kill dozens, including at a wedding venue](https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&amp;at_campaign=rss) ⭐️ 6.0/10
+### [India Proposal to Expand Lok Sabha Seats](https://www.aljazeera.com/news/2026/11/29/india-to-increase-lok-sabha-seats-by-50-percent-what-are-the-implications?traffic_source=rss) ⭐️ 6.0/10
 
-According to BBC World, air strikes by Myanmar&\#x27;s military government have killed dozens of civilians across the country in recent days, including at a wedding venue and a school. Reports relayed via Telegram say a strike on a wedding venue in Moe Bye killed at least 21 people, including five children, and that witnesses and rescuers described a second bomb after rescuers arrived; these accounts are unverified, and the item does not confirm the school strike or the casualty figures.
+According to Al Jazeera, India&\#x27;s Parliament will hold a special session on November 30 to discuss a new government proposal to increase Lok Sabha seats by 50 percent. The source content does not give further details of the proposal, and it has not yet been enacted.
 
-rss · BBC World · Nov 28, 16:53
+rss · Al Jazeera · Nov 29, 14:48
 
-**「Background」** Myanmar&\#x27;s civil war began after the military seized power in a February 2021 coup, which sparked nationwide protests and armed resistance. The strikes came in the week after an international court found the state had committed genocide, according to The Guardian and Yahoo News reports.
+**「Background」** The Lok Sabha is India&\#x27;s lower house of Parliament, and each of its members represents one geographic constituency. According to India Today, a revised bill would raise seats by a uniform 50 percent for every state and union territory and freeze the new allocations and boundaries until 2051 if passed.
+
+**「Impact」** If adopted, the government says the expansion would allow women&\#x27;s reservation in Lok Sabha seats to take effect by 2029, while critics question how seats would be distributed among states.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Airstrikes_in_the_Myanmar_civil_war_%282021%E2%80%93present%29">Airstrikes in the Myanmar civil war (2021–present) - Wikipedia</a></li>
-<li><a href="https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens">Myanmar military airstrikes on wedding and market kill at least 30</a></li>
-<li><a href="https://sg.news.yahoo.com/airstrike-myanmar-wedding-venue-kills-133408624.html">Airstrikes on wedding venue , other sites kill at least 30 in Myanmar</a></li>
+<li><a href="https://en.wikipedia.org/wiki/List_of_constituencies_of_the_Lok_Sabha">List of constituencies of the Lok Sabha - Wikipedia</a></li>
+<li><a href="https://www.indiatoday.in/india/story/shashi-tharoor-on-delimitation-bill-says-many-mps-will-only-come-to-clap-3049567-2026-11-29">Shashi Tharoor says many MPs will only come to clap... - India Today</a></li>
+<li><a href="https://economictimes.indiatimes.com/news/politics-and-nation/lok-sabha-expansion-and-delimitation-arguments-for-and-against/articleshow/136225893.cms">Lok Sabha expansion and delimitation: Arguments for and ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Myanmar`, `#air strikes`, `#civilian casualties`, `#military government`, `#armed conflict`, `#human rights`, `#BBC World`
+**Tags**: `#India`, `#Lok Sabha`, `#Parliament`, `#electoral reform`, `#government proposal`, `#Al Jazeera`
 
 ---
 
 <a id="item-world-news-5"></a>
-### [Pakistan Sends Troops to Saudi Arabia Amid Houthi Threat](https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss) ⭐️ 6.0/10
+### [Duterte murder trial to revisit Philippine drug war violence](https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&amp;at_campaign=rss) ⭐️ 5.0/10
 
-Pakistan has announced it is sending troops to Saudi Arabia to strengthen defences against Houthi attacks. Houthi media separately reported a Saudi strike on Yemen&\#x27;s Ras Isa port, which has not been independently confirmed.
+A BBC World feature reports that the upcoming murder trial of former Philippine president Rodrigo Duterte will revisit the violence of his anti-drug campaign. The article says the trial could offer thousands of victims an accountability they have long been denied. The supplied text does not give the court, trial date, or charges.
 
-rss · Al Jazeera · Nov 29, 10:19
+rss · BBC World · Nov 28, 23:14
 
-**「Background」** Pakistan and Saudi Arabia have a mutual defence pact under which an attack on either is treated as an attack on both. Since August, according to a Wikipedia overview of 2026 Yemen fighting, the Houthis have struck Saudi targets, including the Jizan oil refinery and the port city of Yanbu.
+**「Background」** Duterte is detained at the International Criminal Court \(ICC\) in The Hague, facing charges of crimes against humanity over his war on drugs. On 23 April 2026, a pre-trial chamber unanimously confirmed three counts and sent the case to a trial chamber.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Strategic_Mutual_Defence_Agreement">Strategic Mutual Defence Agreement - Wikipedia</a></li>
-<li><a href="https://en.wikipedia.org/wiki/2026_Yemen_offensives">2026 Yemen offensives - Wikipedia</a></li>
+<li><a href="https://www.icc-cpi.int/philippines/duterte">Duterte | International Criminal Court</a></li>
+<li><a href="https://www.icc-cpi.int/victims/duterte-case">Duterte case | International Criminal Court</a></li>
+<li><a href="https://www.rappler.com/philippines/current-stage-status-rodrigo-duterte-icc-case/">Where are we now in Rodrigo Duterte&#x27;s ICC case? - RAPPLER</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Pakistan`, `#Saudi Arabia`, `#Houthis`, `#Yemen`, `#military deployment`, `#Ras Isa`, `#Red Sea conflict`
+**Tags**: `#Philippines`, `#Rodrigo Duterte`, `#drug war`, `#human rights`, `#trial`, `#accountability`, `#BBC World`
 
 ---
 
 <a id="item-world-news-6"></a>
-### [Argentina&\#x27;s bid to block Falklands oil drilling rejected](https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&amp;at_campaign=rss) ⭐️ 5.0/10
+### [About 2,000 Migrants Arrive in Crete by Boat](https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&amp;at_campaign=rss) ⭐️ 5.0/10
 
-A joint venture between UK and Israeli companies is set to begin oil and gas exploration in the Falklands, and Argentina&\#x27;s attempt to block it, made as part of its sovereignty claim, has reportedly been rejected. The available text does not say which body made the decision, when, or on what grounds.
+According to Greek officials, about 2,000 migrants have arrived in Crete by boat since Friday. Greece&\#x27;s migration minister described the weekend influx as the most difficult of the year.
 
-rss · BBC World · Nov 28, 18:01
+rss · BBC World · Nov 29, 17:36
 
-**「Background」** Argentina claims sovereignty over the Falkland Islands, which Britain holds as an overseas territory in the South Atlantic. According to AP, Argentina&\#x27;s bid to block the drilling was heard by an international tribunal.
+**「Background」** Arrivals from Libya to Crete have been rising while irregular migration has been falling on several other routes into the EU. According to Migration Minister Thanos Plevris, Greece recorded about 40,000 arrivals in the first 11 months of 2026, roughly 25,000 of them people who came from Libya and travelled toward Crete.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.bbc.co.uk/news/articles/c84gnq3qq9rno">Argentina&#x27;s bid to stop Falklands oil drilling rejected - BBC</a></li>
-<li><a href="https://www.cnn.com/2026/11/28/americas/argentina-falklands-uk-oil-drilling-rejected-intl">Argentina loses bid to halt UK-backed oil exploration near ...</a></li>
-<li><a href="https://apnews.com/article/britain-argentina-falklands-drilling-oil-0ebac77a05fb8933c371b7c898e80155">Argentina&#x27;s attempt to halt Falkland Islands oil drilling ...</a></li>
+<li><a href="https://www.euronews.com/2026/11/19/on-board-with-frontex-euronews-patrols-the-waters-off-crete-as-migrant-arrivals-from-libya">On board with Frontex: Euronews patrols the waters off Crete as...</a></li>
+<li><a href="https://greekcitytimes.com/2026/11/26/greece-sees-largest-ever-voluntary-migrant-return-flight/">Greece Sees Largest-Ever Voluntary Migrant Return Flight</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Falklands`, `#Argentina`, `#United Kingdom`, `#Israel`, `#sovereignty dispute`, `#oil and gas exploration`, `#energy`, `#BBC`
+**Tags**: `#migration`, `#Greece`, `#Crete`, `#Mediterranean`, `#border security`, `#government`
 
 ---
 
 <a id="item-world-news-7"></a>
 ### [Costa Rica Bars UN Rapporteur Francesca Albanese](https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&amp;at_campaign=rss) ⭐️ 5.0/10
 
-Costa Rica reportedly stopped UN Special Rapporteur Francesca Albanese at its airport and barred her entry, despite her planned receipt of an honorary university doctorate. Albanese is an outspoken critic of Israel&\#x27;s conduct in Gaza; the supplied report does not include an official government statement or a stated reason for the decision.
+According to the BBC, Costa Rica stopped UN Special Rapporteur Francesca Albanese at the airport and barred her from entering the country. She had been due to receive an honorary university doctorate there. The supplied source does not state the government&\#x27;s reasons, and the details are limited.
 
 rss · BBC World · Nov 28, 20:57
 
-**「Background」** Albanese, a UN special rapporteur on the occupied Palestinian territory, had travelled to Costa Rica at the invitation of the University of Costa Rica, which planned to award her an honorary doctorate. Reports say she was denied entry and held overnight at the airport, and Al Jazeera reported she later left after a constitutional court verdict and a second night there.
+**「Background」** Francesca Albanese is an independent UN human rights investigator who was invited to Costa Rica to receive an honorary degree. Costa Rica reportedly justified the denial of entry by citing an &quot;international alert over links to terrorist acts,&quot; according to a report by the Jerusalem Post.
+
+**「Why it matters」** The move may add to diplomatic tension over Albanese&\#x27;s criticism of Israel&\#x27;s conduct in Gaza.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.abc.net.au/news/2026-11-28/francesca-albanese-detained-at-costa-rica-airport/107437818">UN rapporteur Francesca Albanese in limbo as entry denied at...</a></li>
-<li><a href="https://www.palestinechronicle.com/humiliated-and-threatened-costa-rica-bars-entry-detains-francesca-albanese/">&#x27;Humiliated and Threatened&#x27;: Costa Rica Bars Entry , Detains...</a></li>
-<li><a href="https://www.aljazeera.com/news/2026/11/28/uns-albanese-leaves-costa-rica-airport-after-constitutional-court-verdict">UN’s Albanese leaves Costa Rica airport after... | Al Jazeera</a></li>
+<li><a href="https://www.abc.net.au/news/2026-11-28/francesca-albanese-detained-at-costa-rica-airport/107437818">UN rapporteur Francesca Albanese denied entry at Costa Rica ...</a></li>
+<li><a href="https://www.jpost.com/international/article-916364">Francesca Albanese arrives in Mexico after two nights in ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Costa Rica`, `#Francesca Albanese`, `#UN Special Rapporteur`, `#Gaza`, `#Israel`, `#diplomacy`, `#human rights`, `#entry ban`
+**Tags**: `#Costa Rica`, `#Francesca Albanese`, `#UN Special Rapporteur`, `#diplomacy`, `#Israel-Gaza`, `#human rights`, `#BBC`
 
 ---
 
 <a id="item-world-news-8"></a>
-### [Iran&\#x27;s Rial Hits 3 Million per US Dollar](https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar?traffic_source=rss) ⭐️ 5.0/10
+### [Spain&\#x27;s snap election and the far-right question](https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&amp;at_campaign=rss) ⭐️ 5.0/10
 
-Iran&\#x27;s currency, the rial, has reached 3 million to the US dollar, according to Al Jazeera. The outlet links the drop to the government printing money to cover budget shortfalls during an economic crisis.
+Spain is holding a snap general election called by Prime Minister Pedro Sánchez. According to a BBC World video report, millions of voters are heading to the polls in a vote that could bring the far right back to power. The item gives no results, dates, party names, or polling figures, so the outcome is not yet known.
 
-rss · Al Jazeera · Nov 29, 13:45
+rss · BBC World · Nov 29, 08:41
 
-**「Background」** Reuters and Investing.com reported that the rial was already at record lows in late November 2026, amid rising inflation, tougher US sanctions, and a widening embargo that included naval action.
-
-**「Why it matters」** A weaker rial makes imports more expensive for ordinary Iranians, which can add to inflation pressure.
+**「Background」** Socialist Prime Minister Pedro Sánchez called the snap election on 5 October, and it is Spain&\#x27;s fifth general election in just over a decade. Bloomberg reports that Sánchez argued his minority government needs broader support.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.reuters.com/world/middle-east/iran-rial-falls-near-3-million-us-dollar-sanctions-blockade-weigh-2026-11-28/">Iran rial hits record low near 3 million per dollar as ...</a></li>
-<li><a href="https://finance.yahoo.com/markets/currencies/articles/iran-rial-falls-near-3-191750909.html?fr=sycsrp_catchall">Iran rial falls to near 3 million to US dollar as sanctions ...</a></li>
+<li><a href="https://www.theguardian.com/world/2026/nov/16/will-spains-snap-election-in-november-bring-a-far-right-party-into-government">Will Spain’s snap election in November bring a far-right ...</a></li>
+<li><a href="https://www.bloomberg.com/news/articles/2026-11-27/spain-election-2026-how-pedro-sanchez-s-snap-vote-is-an-opening-for-far-right">Spain Election 2026: How Pedro Sánchez’s Snap Vote Is an ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Iran`, `#economy`, `#currency`, `#rial`, `#inflation`, `#government budget`, `#Al Jazeera`
+**Tags**: `#Spain`, `#elections`, `#far-right politics`, `#European politics`, `#BBC`, `#video`
 
 ---
 
 <a id="item-world-news-9"></a>
-### [Bosnia Expels Four Iranian Nationals](https://www.aljazeera.com/news/2026/11/29/bosnia-and-herzegovina-expels-four-iran-nationals-over-suspected-espionage?traffic_source=rss) ⭐️ 5.0/10
+### [Netanyahu Proposes Rotating Premiership with Eisenkot](https://www.aljazeera.com/video/newsfeed/2026/11/29/jerusalem-daily-netanyahu-offers-to-rotate-israeli-premiership?traffic_source=rss) ⭐️ 5.0/10
 
-Bosnia and Herzegovina has expelled four Iranian nationals over suspected espionage, according to Al Jazeera. Three of the four hold diplomatic status at Iran&\#x27;s embassy in Sarajevo.
+Israeli caretaker Prime Minister Benjamin Netanyahu has reportedly proposed a rotating premiership with his rival, Gadi Eisenkot, according to Al Jazeera&\#x27;s video news summary. The item does not give details of the proposal or any response from Eisenkot.
 
-rss · Al Jazeera · Nov 29, 12:50
+rss · Al Jazeera · Nov 29, 17:10
 
-**「Background」** &quot;Persona non grata&quot; is a diplomatic term meaning a host country has declared a diplomat unwelcome and requires them to leave. According to one report, the accusations came from Bosnia and Herzegovina&\#x27;s intelligence agency.
+**「Background」** Israel&\#x27;s 2026 election produced a deadlock, and in early November President Isaac Herzog chose Gadi Eisenkot to try to form a government. Eisenkot had vowed to announce a government by the 6 December deadline, without seeking a 14-day extension.
 
-**「Why it matters」** The expulsions of diplomats are a direct diplomatic step between Sarajevo and Tehran, though the scope of any wider consequence is not yet clear.
+**「Why it matters」** If accepted, a rotation deal would shape who leads Israel&\#x27;s government and how a coalition would be formed, but the proposal is not confirmed as agreed.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://thegeopost.com/en/news/bosnja-debon-kater-diplomate-iraniane/">Bosnia expels four Iranian diplomats - The Geopost</a></li>
-<li><a href="https://theinsightinternational.com/bosnia-expels-iranian-diplomats-espionage-sarajevo-embassy-november-29/">Bosnia expels four Iranians from Sarajevo embassy over ...</a></li>
+<li><a href="https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot">Eisenkot appears to reject Netanyahu ’s push for unity... | The Guardian</a></li>
+<li><a href="https://www.theguardian.com/world/2026/nov/07/israel-president-gadi-eisenkot-form-government">Israel ’s president picks Yashar leader Gadi Eisenkot ... | The Guardian</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Bosnia and Herzegovina`, `#Iran`, `#espionage`, `#diplomacy`, `#expulsion`, `#Sarajevo`
+**Tags**: `#Israel`, `#Benjamin Netanyahu`, `#Gadi Eisenkot`, `#Israeli politics`, `#government formation`, `#coalition`, `#Al Jazeera`
 
 ---
 
 <a id="item-world-news-10"></a>
-### [Two Killed in Bangladesh Violence Over Hasina Return Tensions](https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan?traffic_source=rss) ⭐️ 5.0/10
+### [Settler assault on Spanish journalist in Jericho](https://www.aljazeera.com/news/2026/11/29/israeli-settlers-assault-spanish-journalist-as-troops-stand-by?traffic_source=rss) ⭐️ 5.0/10
 
-Two people were reported killed in Bangladesh as supporters of ousted Prime Minister Sheikh Hasina clashed with members of the governing BNP party amid tensions over her planned return. The source item gives no details on the location or who was responsible for the deaths, and does not include official confirmation.
+According to a Telecinco video, an Israeli settler pushed a Spanish journalist into a wall in Jericho in the occupied West Bank while Israeli soldiers stood by. The item does not include an official response from the Israeli military, and the account rests on the video&\#x27;s description.
 
-rss · Al Jazeera · Nov 29, 12:16
+rss · Al Jazeera · Nov 29, 15:58
 
-**「Background」** Sheikh Hasina was ousted in August 2024 after student-led protests and fled to India, and the BNP later won an election, with Tarique Rahman sworn in as prime minister in February. Hasina&\#x27;s plan to return from exile on December 16 has made the government wary that her return could prompt support for her party, according to Reuters.
+**「Background」** Spanish broadcaster Telecinco reported that reporter Laura de Chiclana Benjumeda was attacked by settlers in the West Bank while covering violence against Palestinians. Times of Israel said the footage shows the incident in Jericho earlier this month.
+
+**「Why it matters」** The incident raises press freedom concerns for foreign journalists reporting in the West Bank.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.reuters.com/world/asia-pacific/why-is-sheikh-hasinas-plan-return-bangladesh-contentious-2026-11-24/">Explainer: Why is Sheikh Hasina&#x27;s plan to return to ...</a></li>
-<li><a href="https://www.congress.gov/crs_external_products/R/PDF/R48975/R48975.1.pdf">Recent Political Developments in Bangladesh: Background and ...</a></li>
+<li><a href="https://www.jpost.com/middle-east/article-916429">Israeli settlers attack Spanish reporter covering West Bank ...</a></li>
+<li><a href="https://www.timesofisrael.com/liveblog_entry/footage-shows-spanish-journalist-violently-shoved-by-settler-in-jericho-earlier-this-month/">Footage shows Spanish journalist violently shoved by settler ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Bangladesh`, `#Sheikh Hasina`, `#BNP`, `#political violence`, `#domestic politics`, `#South Asia`
+**Tags**: `#West Bank`, `#Jericho`, `#Israeli settlers`, `#press freedom`, `#journalist assault`, `#Israeli military`, `#Spain`, `#Telecinco`
 
 ---
 
 <a id="item-world-news-11"></a>
-### [Did Iran use Starlink in attacks against US forces?](https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces?traffic_source=rss) ⭐️ 5.0/10
+### [Argentina loses bid to stop Falklands oil drilling](https://www.aljazeera.com/video/newsfeed/2026/11/29/argentina-loses-bid-to-stop-falkland-oil-drilling?traffic_source=rss) ⭐️ 5.0/10
 
-According to a Washington Post report relayed by Al Jazeera, Iran used SpaceX&\#x27;s Starlink satellite internet service in the early days of a war involving US forces. The item gives no details on which attacks, when, or where, and it does not include confirmation from SpaceX, the US military, or Iran.
+According to Al Jazeera, an international tribunal rejected Argentina&\#x27;s request to halt a US-Israeli oil drilling project. The report does not name the tribunal, the operator, or the reasoning behind the decision, and it gives no further details of the ruling.
 
-rss · Al Jazeera · Nov 29, 12:05
+rss · Al Jazeera · Nov 29, 15:30
 
-**「Background」** The war began after the United States and Israel launched strikes against Iran, according to Reuters&\#x27; summary of the Washington Post report. The Post also reported that Musk was angered to learn of unauthorized uses of Starlink by both Tehran and the Pentagon.
+**「Background」** Argentina and the United Kingdom have disputed sovereignty over the Falkland Islands, which Argentina calls the Islas Malvinas, for decades. Argentina asked the Hamburg-based International Tribunal for the Law of the Sea for provisional measures, which are temporary orders, to halt the UK-authorized drilling.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/">Iran used Elon Musk’s Starlink internet satellite system to ...</a></li>
-<li><a href="https://www.reuters.com/business/media-telecom/iran-used-starlink-attacks-us-forces-washington-post-reports-2026-11-28/">Iran used Starlink in attacks on US forces, Washington Post ...</a></li>
+<li><a href="https://www.euronews.com/2026/11/28/argentina-loses-bid-to-halt-oil-drilling-off-falkland-islands">Argentina loses bid to halt oil drilling off Falkland Islands | Euronews</a></li>
+<li><a href="https://www.aa.com.tr/en/world/international-tribunal-rejects-argentinas-bid-to-halt-oil-drilling-near-falkland-islands/4141413">International tribunal rejects Argentina &#x27;s bid to halt oil drilling near...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Iran`, `#Starlink`, `#SpaceX`, `#Elon Musk`, `#US forces`, `#war`, `#satellite communications`, `#Washington Post`, `#Al Jazeera`
+**Tags**: `#Argentina`, `#Falkland Islands`, `#oil drilling`, `#international tribunal`, `#territorial dispute`, `#energy`, `#Al Jazeera`
 
 ---
 
 <a id="item-world-news-12"></a>
-### [Russian strikes on Ukraine and claimed village capture](https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss) ⭐️ 5.0/10
+### [Ebola Deaths Pass 6,000 in DR Congo](https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak?traffic_source=rss) ⭐️ 5.0/10
 
-Russian aerial bombs hit the city centre of Zaporizhzhia, Ukraine, killing a woman, according to the local governor. Al Jazeera&\#x27;s headline also reports three deaths from Russian strikes and says Moscow claims to have captured a village, but the supplied text does not confirm these details.
+According to Al Jazeera, Ebola deaths in the Democratic Republic of the Congo have surpassed 6,000, making it the country&\#x27;s worst outbreak. The report says armed conflict and gaps in healthcare are hampering containment while researchers work to develop vaccines; the source does not say which authority reported the death toll.
 
-rss · Al Jazeera · Nov 29, 10:50
+rss · Al Jazeera · Nov 29, 15:13
 
-**「Context」** Russia and Ukraine have escalated aerial attacks in recent months, according to reporting on the conflict. Earlier in November, Russian guided aerial bombs killed a 99-year-old woman in Balabyne, Zaporizhzhia Oblast, according to Ukrainian media.
+**「Background」** The epidemic was first reported on 14 May 2026 in Ituri Province in eastern DR Congo and has since spread mainly across that region and neighbouring countries.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.pravda.com.ua/eng/news/2026/11/12/8062464/">Russian guided aerial bombs hit Balabyne in Zaporizhzhia Oblast...</a></li>
-<li><a href="https://1-e8259.azureedge.net/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village">Russian strikes on Ukraine kill three as Moscow claims to ...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/2026_Ebola_epidemic">2026 Ebola epidemic - Wikipedia</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Russia`, `#Ukraine`, `#Zaporizhzhia`, `#airstrikes`, `#civilian casualties`, `#Russia-Ukraine war`, `#territorial claims`
+**Tags**: `#Ebola`, `#DR Congo`, `#public health`, `#outbreak`, `#armed conflict`, `#healthcare`, `#vaccines`
 
 ---
 
 <a id="item-world-news-13"></a>
-### [Saudi-led coalition strikes Houthi missile targets in Yemen](https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss) ⭐️ 5.0/10
+### [France slips into recession as elections approach](https://www.aljazeera.com/news/2026/11/29/france-slips-into-recession-what-next-for-ailing-economy-as-elections-loom?traffic_source=rss) ⭐️ 5.0/10
 
-According to the Saudi-led coalition, which released video footage, its strikes in Yemen targeted what it calls &\#x27;vital resources&\#x27; of Houthi missile production. The item gives no location, casualty figures, or independent confirmation of the strikes&\#x27; effects.
+France&\#x27;s national statistics office, INSEE, reported that the economy contracted by 0.2 percent, according to Al Jazeera, which says this places France in recession as elections approach. The available report does not specify the period covered or give further breakdown.
 
-rss · Al Jazeera · Nov 29, 09:05
+rss · Al Jazeera · Nov 29, 14:40
 
-**「Background」** Saudi Arabia intervened in Yemen&\#x27;s civil war in 2015, and its coalition has since fought the Iran-backed Houthis, a conflict that quieted under a UN-brokered ceasefire in 2022. On 3 September 2026, the Houthis launched an offensive against the Saudi-backed Presidential Leadership Council, the internationally recognized government, and in October the coalition said it had destroyed Houthi tunnels and missile launchers.
-
-**「Why it matters」** The strikes point to continued military escalation in the long-running Yemen conflict, though the scale and effect of the damage remain unverified.
+**「Background」** Revised INSEE accounts released on November 27 showed consecutive quarters of contraction, which meets the standard definition of a technical recession. The government is also struggling to pass its 2027 budget, which aims to cut the deficit from 5.4% to 5% of output, and the National Assembly rejected a draft of it in early November.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict">Houthi–Saudi conflict - Wikipedia</a></li>
-<li><a href="https://en.wikipedia.org/wiki/2026_Yemen_offensives">2026 Yemen offensives - Wikipedia</a></li>
-<li><a href="https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen">Saudi-led coalition strikes Houthi targets in Yemen Houthi–Saudi conflict - Wikipedia 2026 Yemen offensives - Wikipedia Saudi-led coalition says it destroyed Houthi missile ... Saudi-led coalition says it struck Houthi missile facilities Conflict in Yemen and the Red Sea | Global Conflict Tracker Houthi-Saudi conflict | 2026, History, Reasons, Oil, &amp; Maps ...</a></li>
+<li><a href="https://www.youtube.com/watch?v=cXpV0G2avjA">Macron Under Pressure Before Presidential Election: France Faces...</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/11/29/france-slips-into-recession-what-next-for-ailing-economy-as-elections-loom">France slips into recession: What next for ailing economy as ...</a></li>
+<li><a href="https://www.rfi.fr/en/france/20261105-french-mps-unanimously-reject-2027-budget-as-political-deadlock-deepens">MPs unanimously reject 2027 French budget as political ... - RFI</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Yemen`, `#Saudi Arabia`, `#Houthis`, `#airstrikes`, `#Saudi-led coalition`, `#missile production`, `#military`
+**Tags**: `#France`, `#recession`, `#economy`, `#INSEE`, `#elections`, `#eurozone`
+
+---
+
+<a id="item-world-news-14"></a>
+### [Iran&\#x27;s rial falls to 3 million per US dollar](https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar?traffic_source=rss) ⭐️ 5.0/10
+
+Iran&\#x27;s currency, the rial, has reached a new low of 3 million rials to one US dollar, according to Al Jazeera. The report links the decline to an ongoing economic crisis in Iran.
+
+rss · Al Jazeera · Nov 29, 13:45
+
+**「Background」** The rial has been under pressure from intensifying US sanctions, a naval blockade and rising prices, and has already hit record lows this year. One report says it has lost a third of its value in three months, food and beverage prices have risen 112.6%, and workers are protesting unpaid wages.
+
+**「Why it matters」** A weaker rial makes imported goods more expensive for Iranians, which adds pressure on household budgets.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.forexfactory.com/news/1439177-iran-rial-hits-record-low-near-3-million">Iran rial hits record low near 3 million per dollar as... | Forex Factory</a></li>
+<li><a href="https://uk.investing.com/news/forex-news/iran-rial-falls-to-near-3-million-to-us-dollar-as-sanctions-blockade-weigh-5007308">Iran rial falls to near 3 million to US dollar as sanctions, blockade...</a></li>
+<li><a href="https://www.ynetnews.com/article/h1b1h9fjmx">‘They’re panicking’: Iran ’s currency hits historic low as US blockade...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Iran`, `#economy`, `#currency`, `#rial`, `#monetary policy`, `#economic crisis`, `#Al Jazeera`
+
+---
+
+<a id="item-world-news-15"></a>
+### [Israel: Eisenkot and Netanyahu Hold Unity Government Talks](https://www.aljazeera.com/news/2026/11/29/eisenkot-netanyahu-hold-talks-can-they-agree-on-a-unity-government?traffic_source=rss) ⭐️ 5.0/10
+
+Israeli politicians Benny Eisenkot and Benjamin Netanyahu are holding talks on a possible unity government. The talks come a month after the October 27 elections left neither political bloc with a majority to form a government.
+
+rss · Al Jazeera · Nov 29, 13:26
+
+**「Background」** Israel&\#x27;s October 27, 2026 election gave Netanyahu&\#x27;s nationalist-religious coalition 53 of 120 seats and Eisenkot&\#x27;s bloc 48, according to Reuters&\#x27; near-complete count, so neither side reached the 61 needed for a majority. Eisenkot&\#x27;s party, Yashar, won 21 seats, and Al Jazeera reported that his pre-election promise not to share power with Netanyahu makes a unity deal politically costly for him, even though some of his allies favor one.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Yashar_%28political_party%29">Yashar (political party) - Wikipedia</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/11/27/eisenkot-navigates-tricky-waters-as-he-tests-power-sharing-with-netanyahu">Eisenkot navigates tricky waters as he tests power-sharing ...</a></li>
+<li><a href="https://www.reuters.com/graphics/ISRAEL-ELECTION/RESULTS/akvelybkapr/">Live 2026 Israel election results - reuters.com</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Israel`, `#Benjamin Netanyahu`, `#Benny Eisenkot`, `#coalition talks`, `#unity government`, `#elections`, `#government formation`
+
+---
+
+<a id="item-world-news-16"></a>
+### [Houthi Advance on Aden Threatens Yemen Aid Lifeline](https://www.aljazeera.com/news/2026/11/29/as-houthis-advance-on-aden-another-aid-lifeline-for-yemen-is-at-risk?traffic_source=rss) ⭐️ 5.0/10
+
+Al Jazeera reports that Houthi forces advancing toward Aden, Yemen&\#x27;s government interim capital and main aid hub, could make the city the next front line and put another humanitarian lifeline at risk. The supplied text is a single sentence, so details of the advance, its timing, and its current extent are not confirmed here.
+
+rss · Al Jazeera · Nov 29, 13:12
+
+**「Background」** Yemeni government forces said on November 16 that they had withdrawn from Dhubab airport and nearby territory near the Bab al-Mandeb strait to defend Aden. Military and government sources told France 24 that Houthi forces had reached within 60 kilometres of Aden, and the fighting is part of the wider Houthi–Saudi conflict, which has been linked to the spillover of the 2026 Iran war.
+
+**「Possible impact」** The Jerusalem Post reports that Houthi advances toward Aden have raised concerns about global shipping and Saudi Arabia&\#x27;s security, though the supplied material does not confirm any specific disruption.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/2026_Yemen_offensives">2026 Yemen offensives - Wikipedia</a></li>
+<li><a href="https://www.france24.com/en/middle-east/20261115-yemen-houthis-advance-to-within-60-kilometres-of-aden-military-sources-say">Yemen &#x27;s Houthis advance on Aden as government... - France 24</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/11/16/houthis-edge-closer-to-aden-as-yemeni-forces-pull-out-of-bab-al-mandeb">Houthis edge closer to Aden as Yemeni forces pull out of... | Al Jazeera</a></li>
+<li><a href="https://www.jpost.com/middle-east/article-915936">Houthi advance toward Aden threatens Saudi Arabia, global shipping</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Yemen`, `#Houthis`, `#Aden`, `#humanitarian aid`, `#armed conflict`, `#Al Jazeera`
 
 ---
 
 ## Financial News
 
 <a id="item-finance-news-1"></a>
-### [FDIC Seizes United Fidelity Bank; First Citizens to Take Over Deposits](https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html) ⭐️ 6.0/10
+### [FDIC Seizes United Fidelity Bank; First Citizens Takes Over](https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html) ⭐️ 6.0/10
 
-U.S. regulators seized Evansville, Indiana-based United Fidelity Bank, and the Federal Deposit Insurance Corp. \(FDIC\) said First Citizens Bank will take over all of its deposits and assets. The item gives no figures on the bank&\#x27;s size, so the headline&\#x27;s claim that this is the biggest U.S. bank failure since 2024 cannot be checked here.
+The Federal Deposit Insurance Corp. \(FDIC\) seized Evansville, Indiana-based United Fidelity Bank, and First Citizens Bank will take over all of its deposits and assets. The headline describes this as the biggest U.S. bank failure since 2024, though the source excerpt does not provide asset, deposit, or loss figures to measure its size.
 
 rss · CNBC Top News · Nov 28, 22:28
 
-**「Background」** Federal regulators closed United Fidelity, which had about $5.9 billion in total assets and $5.4 billion in deposits as of September 30, 2026, according to the FDIC. The FDIC reported that 2 U.S. bank failures occurred in 2024, which gives a baseline for the headline&\#x27;s &quot;since 2024&quot; comparison.
+**「Background」** When a bank fails, the Federal Deposit Insurance Corp. \(FDIC\) is appointed receiver to protect depositors, and it arranged for First-Citizens Bank &amp; Trust Company of Raleigh, North Carolina, to assume substantially all of United Fidelity&\#x27;s deposits and purchase substantially all of its assets.
+
+**「Impact」** The FDIC estimates the failure will cost its Deposit Insurance Fund, which is financed by banks, about $1.83 billion, so the cost falls on the banking industry that funds the insurance.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.fdic.gov/news/press-releases/2026/first-citizens-bank-trust-company-raleigh-north-carolina-assumes">First - Citizens Bank &amp; Trust Company, Raleigh, North... | FDIC .gov</a></li>
-<li><a href="https://www.youtube.com/watch?v=q4Zftb6wL94">FDIC shuts down Indiana -based United Fidelity with nearly... - YouTube</a></li>
-<li><a href="https://www.fdic.gov/resources/resolutions/bank-failures/in-brief/2024">Bank Failures | FDIC.gov</a></li>
+<li><a href="https://www.fdic.gov/bank-failures/frequently-asked-questions-united-fidelity-bank-fsb-evansville.pdf">FAQs United Fidelity Bank, fsb, Evansville, IN - FDIC</a></li>
+<li><a href="https://www.fdic.gov/news/press-releases/2026/first-citizens-bank-trust-company-raleigh-north-carolina-assumes">First-Citizens Bank &amp; Trust Company, Raleigh, North Carolina ...</a></li>
+<li><a href="https://apnews.com/article/united-fidelity-bank-a01d066d778855d919761cc77e1b0b00">US shuts United Fidelity Bank in biggest bank failure since ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#bank failure`, `#FDIC`, `#First Citizens Bank`, `#bank resolution`, `#deposit insurance`
+**Tags**: `#bank failure`, `#FDIC resolution`, `#First Citizens Bank`, `#regional banking`, `#deposit insurance`
 
 ---
 
 <a id="item-finance-news-2"></a>
-### [Russian Strikes Reportedly Halt Ukraine&\#x27;s Steel Production](https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a) ⭐️ 6.0/10
+### [Russian Strikes Halt Ukrainian Steel Production](https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a) ⭐️ 6.0/10
 
-Russian attacks have reportedly halted steel production in Ukraine for the first time since the country became independent after the Soviet era, raising fears of economic collapse in steel-dependent cities. The source does not provide output volumes, affected plants, or timing.
+Russian bombings have halted steel production at Ukrainian plants for the first time in the country&\#x27;s post-Soviet history. The FT reports concern about &\#x27;zombie cities&\#x27;, towns that depend on those plants for their economic survival.
 
 rss · FT Markets · Nov 29, 05:00
 
-**「Background」** Russian missile strikes on Ukrainian steel mills were already reported earlier this year, when Ukrainian outlet NV said key plants had been forced to halt operations, and the FT reports that one Dnipro facility was still idle in mid-November.
+**「Background」** Metinvest&\#x27;s Zaporizhstal plant, about 30 km from the front line, is one of two Ukrainian steel operations that suspended production after the attacks, and its Dnipro facility was still halted as of mid-November. &quot;Zombie cities&quot; refers to towns built around such mills that could lose their main source of jobs.
 
-**「Who is affected」** Workers and residents of the four affected steel cities would bear the main impact, because Metinvest&\#x27;s CEO says a prolonged shutdown would significantly damage local economies that depend on the plants.
+**「Who is affected」** Steel workers and the towns that rely on these plants face the risk of lost jobs and local income if production stays halted.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a">Russian attacks on Ukraine ’s steel plants prompt fears of ‘zombie cities’</a></li>
-<li><a href="https://english.nv.ua/business/russian-missile-strikes-halt-ukraine-steel-plants-50645589.html">Russian missile strikes halt Ukraine steel plants / The New Voice of...</a></li>
-<li><a href="https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a">Russian attacks on Ukraine’s steel plants prompt fears of ...</a></li>
-<li><a href="https://gmk.center/en/news/a-halt-to-steel-production-will-hit-the-economies-of-industrial-towns-metinvest/">Interview with Ryzhenkov: a halt to the steel industry will ...</a></li>
+<li><a href="https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a">Russian attacks on Ukraine ’s steel plants prompt fears of ‘ zombie ...</a></li>
+<li><a href="https://clashreport.com/world/articles/ukraine-steel-plants-zombie-cities-vmln0w2k4ic">Ukraine ’s Steel Industry Grinds to Halt Under Russian Missile Strikes...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Ukraine steel industry`, `#Russia-Ukraine war economy`, `#industrial production`, `#regional economic impact`, `#war damage to infrastructure`
+**Tags**: `#Ukraine steel industry`, `#Russia-Ukraine war`, `#industrial production`, `#war economy`, `#regional economic impact`
 
 ---
 
 <a id="item-finance-news-3"></a>
-### [Saudi-Led Strikes on Houthi Targets Amid Port Threats](https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html) ⭐️ 5.0/10
+### [Iranian Army Reports Tanker Fire Near Strait of Hormuz](https://telegram.me/financialjuice/150075) ⭐️ 6.0/10
 
-Saudi-led coalition forces struck Houthi targets, and the Iran-backed group has threatened key ports, according to CNBC. The source describes this as a sign that the wider Middle East conflict, which it says began with U.S. and Israeli strikes in February, is continuing.
+According to Iran&\#x27;s army, as relayed by the Iranian news agency ISNA, a tanker caught fire after hitting a mine on an unauthorized route near the Strait of Hormuz. The report has not been independently confirmed, and no details on casualties, damage, or the vessel are available.
 
-rss · CNBC Top News · Nov 29, 13:36
+telegram · financialjuice · Nov 28, 21:27
 
-**「Background」** Iran-backed Houthi forces in Yemen have been exchanging strikes with a Saudi-led coalition since at least early November, when the coalition hit Ras Isa, a Red Sea oil terminal; Houthi TV claimed a berth and a docked commercial ship were struck. On November 25, the coalition said a Houthi attack on Saudi Arabia&\#x27;s Jizan port caused only minor damage.
+**「Background」** Iranian outlets reported in late October 2026 that several tankers hit mines on unauthorized routes in the Strait of Hormuz, a narrow waterway through which much of the world&\#x27;s oil passes, and an Iranian army spokesman said Iran would keep the strait closed until its conditions were met.
 
-**「Who could be affected」** Shipping companies, oil buyers, and energy markets that rely on Red Sea routes face added disruption risk, since the Houthis reportedly seized a key Red Sea island and declared vessels loading or discharging at Saudi ports prohibited.
+**「Impact」** Tanker operators and crews using the Strait of Hormuz face a direct risk of vessel damage and delays from mines, and reports of similar strikes in the area have raised concern about oil shipments passing through the chokepoint.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.aljazeera.com/news/2026/11/25/houthis-target-saudi-arabias-red-sea-ports-as-strikes-escalate">Houthis target Saudi Arabia’s Red Sea ports as strikes ... | Al Jazeera</a></li>
-<li><a href="https://www.forwardernews.com/news/2026-11-01-coalition-strikes-reach-ras-isa">Saudi - led strikes reach Ras Isa , a working Red Sea... | Forwarder News</a></li>
-<li><a href="https://www.nytimes.com/2026/09/11/world/middleeast/yemen-houthis-bab-al-mandab.html">Houthis Seize a Key Red Sea Island, Threatening Another Global Oil...</a></li>
-<li><a href="https://strategicenergymap.org/chokepoints/bab-el-mandeb/">Bab el-Mandeb: is it open? Status, ship traffic ... | Strategic Energy Map</a></li>
+<li><a href="https://tasnimnews.ir/en/news/2026/10/29/3735339/three-oil-tankers-hit-mines-on-unauthorized-route-in-strait-of-hormuz-irgc">Three Oil Tankers Hit Mines on Unauthorized Route in Strait of ...</a></li>
+<li><a href="https://www.cnbc.com/2026/11/24/iran-trump-hormuz-crude-.html">Iran says three tankers hit mines in Hormuz despite U.S. escort</a></li>
+<li><a href="https://www.youtube.com/watch?v=w-Zz34gA_Tk">What*The* Hormuz : Why Tanker Attacks Are Surging While Oil Rates...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Middle East conflict`, `#Houthis`, `#Saudi Arabia`, `#Red Sea shipping`, `#Geopolitical risk`
+**Tags**: `#Strait of Hormuz`, `#Tanker shipping`, `#Oil supply risk`, `#Maritime security`, `#Iran`
 
 ---
 
 <a id="item-finance-news-4"></a>
-### [OPEC+ Expected to Hold Oil Output Steady](https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html) ⭐️ 5.0/10
+### [OPEC+ Keeps Oil Output Targets Unchanged](https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html) ⭐️ 5.0/10
 
-CNBC reports that OPEC+, the group of oil-producing countries led by Saudi Arabia and Russia, is expected to keep its oil output unchanged amid the Iran war and disagreements over production capacity. The article notes the U.S. continues to gain market share, but it gives no specific production volumes or figures.
+OPEC+ decided at a Sunday meeting to keep its current oil production targets unchanged, according to a statement from Algeria&\#x27;s energy ministry cited in the source. The source says the Iran war and disagreements over production capacity threaten another difficult year for the group, while the U.S. continues to gain market share.
 
 rss · CNBC Top News · Nov 29, 12:06
 
-**「Background」** OPEC+, a group of major oil-producing countries that coordinate output, introduced production cuts in 2022 and has been gradually easing them through 2026, according to MUFG Research.
+**「Background」** Seven OPEC+ members had been raising output in small monthly steps earlier this year, and all current output quotas expire at the end of 2026. Rapidan Energy Group, an oil analysis firm, also expects no changes to production targets because it is unclear how long the U.S.-Iran war will last.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.mufgresearch.com/commodities/commodities-update-november-26-2026/">OPEC+ faces challenge of unresolved war and market surplus in ...</a></li>
+<li><a href="https://www.dailysabah.com/business/energy/7-opec-nations-skip-to-mention-any-2027-quotas-after-meeting">7 OPEC+ nations skip to mention any 2027 quotas after meeting</a></li>
+<li><a href="https://www.dailysabah.com/business/energy/7-opec-nations-skip-to-mention-any-2027-quotas-after-meeting">7 OPEC+ nations skip to mention any 2027 quotas after... | Daily Sabah</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#OPEC+`, `#oil supply`, `#Iran war`, `#production capacity`, `#U.S. oil market share`
+**Tags**: `#OPEC+`, `#oil production`, `#Iran war`, `#oil market`, `#U.S. market share`
 
 ---
 
 <a id="item-finance-news-5"></a>
-### [Borrower Wins Back Student Loan Forgiveness Credit](https://www.cnbc.com/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html) ⭐️ 5.0/10
+### [US Corn Growers Push for Year-Round E15 Fuel Sales](https://www.ft.com/content/1b1d3763-be97-4cd1-9766-53362d12d30c?syn-25a6b1a6=1) ⭐️ 5.0/10
 
-According to CNBC, borrower Nicholas Yund regained Public Service Loan Forgiveness \(PSLF\) credit after the Education Department reduced his qualifying payment count. He reportedly documented his payments and sought help from lawmakers to get the count restored.
+US corn growers are urging Congress to approve year-round sales of E15, a gasoline blend with a higher share of ethanol \(a fuel made from corn\) than standard gasoline, and oil refiners oppose the move. The supplied text is only a headline and one-line summary, so no bill status, figures, or timelines can be confirmed.
 
-rss · CNBC Top News · Nov 28, 14:34
+rss · FT Markets · Nov 29, 16:00
 
-**「Background」** Public Service Loan Forgiveness \(PSLF\) cancels remaining federal Direct Loan balances after 120 qualifying monthly payments made while working full time for an eligible employer, and the Education Department has recently been recalculating some borrowers&\#x27; payment counts, which it has attributed to coding errors.
-
-**「Who is affected」** Public Service Loan Forgiveness borrowers whose qualifying payment counts were lowered by the Education Department&\#x27;s corrections of Biden-era errors may have to document their own payments to recover credit, which could delay when they qualify for forgiveness. One outlet reports that counts are dropping for thousands of borrowers.
+**「Background」** E15 is gasoline blended with up to 15% ethanol, and the US has allowed its sale in summer months only in some places, with eight states granted a permanent federal waiver effective April 2025. The House passed a bill in May 2026 to allow year-round E15 sales nationwide, and a similar Senate bill is pending.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.thestreet.com/personal-finance/pslf-payment-count-drops-education-department-coding-errors">PSLF payment counts drop as agency blames coding errors</a></li>
-<li><a href="https://www.tateesq.com/learn/pslf-qualifying-payments">PSLF Qualifying Payments : What Counts Toward Your 120</a></li>
-<li><a href="https://www.wol.com/2026/11/28/how-one-borrower-got-credits-restored/">How one borrower got credits restored – World Online</a></li>
-<li><a href="https://thecollegeinvestor.com/87144/pslf-payment-counts-drop-as-education-department-corrects-errors/">PSLF Payment Counts Drop as Education Department Corrects IDR ...</a></li>
+<li><a href="https://www.congress.gov/crs_external_products/IN/PDF/IN10979/IN10979.26.pdf">Year-Round Sale of E15 - Congress.gov</a></li>
+<li><a href="https://www.congress.gov/crs_external_products/IN/PDF/IN10979/IN10979.19.pdf">Year-Round Sale of E15 - Congress.gov</a></li>
+<li><a href="https://thehill.com/homenews/house/5877169-e15-ethanol-fuel-house-vote/">House passes bill for year-round E15 ethanol fuel sales</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#student loans`, `#Public Service Loan Forgiveness`, `#Education Department`, `#consumer finance`, `#borrower advocacy`
+**Tags**: `#E15 fuel policy`, `#ethanol mandates`, `#corn farmers`, `#oil refiners`, `#biofuel regulation`
 
 ---
 
 <a id="item-finance-news-6"></a>
-### [Supreme Court to Hear Challenge to Assault Weapons Bans](https://www.cnbc.com/2026/11/28/supreme-court-to-decide-if-assault-weapons-bans-violate-2nd-amendment.html) ⭐️ 5.0/10
+### [Saudi Civil Defense Warns of Potential Threat in Eastern Province Areas](https://telegram.me/financialjuice/150076) ⭐️ 5.0/10
 
-The Supreme Court will hear arguments on Wednesday on whether state and local assault weapons bans violate the Second Amendment&\#x27;s right &quot;to keep and bear arms.&quot; The item reports only that the case is being heard and does not report a decision.
-
-rss · CNBC Top News · Nov 28, 16:25
-
-**「Background」** The Court agreed on June 30, 2026, to hear two challenges to AR-15 bans, Viramontes v. Cook County and Grant v. Higgins, and it has never previously ruled on whether such bans violate the Second Amendment.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://firearmslaw.duke.edu/2026/06/cert-alert-scotus-grants-certiorari-in-ar-15-ban-cases">Cert Alert: SCOTUS Grants Certiorari in AR-15 Ban Cases</a></li>
-<li><a href="https://secondamendment.net/cases/rifle-magazine-bans/">Supreme Court on AR-15 and Magazine Bans: What Has Been Decided</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Supreme Court`, `#Second Amendment`, `#assault weapons ban`, `#firearms regulation`, `#constitutional law`
-
----
-
-<a id="item-finance-news-7"></a>
-### [Court Rejects Argentina&\#x27;s Bid to Halt Falklands Oil Drilling](https://www.ft.com/content/b9308f74-c823-4144-83ce-7229836bbe59?syn-25a6b1a6=1) ⭐️ 5.0/10
-
-A UN-backed court has rejected an attempt by Argentine President Javier Milei to stop the Falkland Islands&\#x27; new offshore oil drilling. The item gives no details of the court&\#x27;s reasoning or the project&\#x27;s scale.
-
-rss · FT Markets · Nov 28, 14:07
-
-**「Background」** Argentina claims the Falkland Islands, a British overseas territory in the South Atlantic, and its government has tried to relaunch that claim, so it opposes oil drilling that the UK has authorised there.
-
-**「Who is exposed」** The ruling bears directly on Navitas Petroleum, which holds 65% of the Sea Lion offshore project north of the Falklands according to the company, and which has reached a final investment decision and plans development drilling from March 2027, with first oil expected in 2028.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.ft.com/content/b9308f74-c823-4144-83ce-7229836bbe59?syn-25a6b1a6=1">Argentina loses bid to halt Falklands oil drilling</a></li>
-<li><a href="https://www.cnn.com/2026/11/28/americas/argentina-falklands-uk-oil-drilling-rejected-intl">Argentina loses bid to halt UK-backed oil exploration near ...</a></li>
-<li><a href="https://www.navitaspet.com/project/sea-lion/">Sea Lion - Navitas Petroleum</a></li>
-<li><a href="https://www.worldoil.com/news/2026/11/23/navitas-to-begin-sea-lion-development-drilling-offshore-falklands-in-march-2027/">Navitas to begin Sea Lion development drilling offshore ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Falklands oil drilling`, `#Argentina Milei government`, `#offshore energy`, `#international law ruling`, `#resource disputes`
-
----
-
-<a id="item-finance-news-8"></a>
-### [Iranian Army Reports Tanker Fire After Mine Strike Near Hormuz](https://telegram.me/financialjuice/150075) ⭐️ 5.0/10
-
-According to an Iranian army claim relayed by the ISNA news agency, a tanker caught fire after hitting a mine on an unauthorized route near the Strait of Hormuz. The report has not been independently confirmed, and it gives no details on the vessel, crew, or cargo.
-
-telegram · financialjuice · Nov 28, 21:27
-
-**「Background」** The Strait of Hormuz is a narrow waterway that carries a large share of the world&\#x27;s oil shipments, and Iran says this stretch was off-limits to the tanker, which was trying to pass through an area it had prohibited.
-
-**「Who could be affected」** Tanker operators and crude shippers that use the Strait of Hormuz face higher safety risk, since several other tanker fires and mine or projectile incidents in the strait were reported in the preceding two weeks, though most of these are also unconfirmed Iranian or single-source claims.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://sputnikglobe.com/20261129/oil-tanker-strikes-mine-in-strait-of-hormuz---iranian-army-1125157669.html">Oil Tanker Strikes Mine in Strait of Hormuz - Iranian Army</a></li>
-<li><a href="https://www.presstv.co.uk/Detail/2026/11/28/781847/iranian-navy-oil-tanker-catches-fire-after-striking-naval-mine-in-strait-of-hormuz">Iranian Navy: Oil tanker catches fire after striking naval mine in...</a></li>
-<li><a href="https://www.aljazeera.com/news/2026/11/21/tankers-hit-in-strait-of-hormuz-as-iran-tightens-grip-on-shipping">Tankers hit in Strait of Hormuz as Iran tightens grip on shipping</a></li>
-<li><a href="https://www.ibtimes.com/tanker-hit-unidentified-projectile-strait-hormuz-3809799">Tanker Struck In Strait Of Hormuz. Iran Claims Six Vessels ...</a></li>
-<li><a href="https://www.cnbc.com/2026/11/24/iran-trump-hormuz-crude-.html">Iran says three tankers hit mines in Hormuz despite U.S ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Strait of Hormuz`, `#Tanker shipping`, `#Maritime security`, `#Oil supply risk`, `#Iran geopolitics`
-
----
-
-<a id="item-finance-news-9"></a>
-### [Saudi Civil Defense Warns of Potential Threat in Al Ahsa and Abqaiq](https://telegram.me/financialjuice/150076) ⭐️ 5.0/10
-
-Saudi civil defense authorities issued a warning about a potential threat in the Al Ahsa and Abqaiq governorates, which include key oil infrastructure. The item does not describe the nature, timing, or scale of the threat.
+Saudi civil defense has reportedly issued a warning about a potential threat in the Al Ahsa and Abqaiq governorates in eastern Saudi Arabia. The item gives no details on the nature, timing, or credibility of the threat.
 
 telegram · financialjuice · Nov 28, 22:15
 
-**「Background」** Abqaiq is home to what Saudi Aramco describes as the largest crude oil stabilization plant in the world, and drone attacks have previously sparked fires at Aramco oil sites.
+**「Background」** Abqaiq is described as the world&\#x27;s largest oil processing plant, which prepares crude oil for transport, and it was struck in a September 2019 attack that the Houthis said they carried out in retaliation for Saudi Arabia&\#x27;s military role in Yemen.
 
-**「Why it matters」** Abqaiq is a major Saudi oil processing site, so any disruption there could affect global oil supply and risk pricing, but the report gives no evidence that such a disruption is occurring or expected.
+**「Why It Matters」** Abqaiq hosts a major oil-processing facility, so any confirmed disruption there could affect global oil supply, but the report alone does not show whether such a disruption is likely.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://indianexpress.com/article/world/fires-from-drone-attacks-on-two-aramco-sites-under-control-saudi-govt-spokesman-5994618/334/">Saudi Arabia : Drone attacks spark fire at two Aramco oil sites...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Abqaiq">Abqaiq - Wikipedia</a></li>
+<li><a href="https://www.nsenergybusiness.com/projects/abqaiq-oil-processing-facility/">Abqaiq Oil Processing Facility , Eastern Province, Saudi Arabia</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Saudi Arabia`, `#Abqaiq oil facility`, `#oil supply risk`, `#geopolitical risk`, `#civil defense warning`
-
----
-
-<a id="item-finance-news-10"></a>
-### [Trump-Linked WLFI Token Falls About 50% Overnight](https://x.com/DeItaone/status/2126733270259823013) ⭐️ 5.0/10
-
-According to Reuters, as relayed in a Telegram repost, World Liberty Financial&\#x27;s WLFI token fell about 50% overnight, from $0.039 to $0.018. World Liberty said Binance automatically settled and closed the token&\#x27;s outstanding perpetual futures contracts, and Binance said it is reviewing trading activity, while the cause of the drop remains under review.
-
-telegram · Walter\_Bloomberg · Nov 28, 17:48
-
-**「Background」** WLFI launched on September 1, 2025, at roughly $0.33–0.40 per token, according to a Binance Square post, so $0.039 is far below its starting level. CNBC reports that World Liberty Financial, the Trump family-backed company behind the token, blamed Binance&\#x27;s automatic closing of positions for the selloff.
-
-**「Who is directly affected」** Traders holding open WLFI perpetual futures on Binance had those positions automatically closed by the exchange, and Binance is reviewing those closures, so affected traders received settlement outcomes they did not choose.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.binance.com/en/square/post/29238046573905">Rug Pull or Just Volatility? $ TRUMP and $MELANIA | Binance Square</a></li>
-<li><a href="https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html">World Liberty Financial blames Binance after token falls more than...</a></li>
-<li><a href="https://www.ainvest.com/news/wlfi-52-crash-collateral-problem-binance-glitch-2611/">WLFI&#x27;s 52% Crash Was a Collateral Problem, Not a Binance ...</a></li>
-<li><a href="https://www.thecoinrepublic.com/2026/11/28/wlfi-news-binance-breaks-silence-on-wlfi-futures-controversy-as-wlfi-price-crash/">WLFI News: Binance Breaks Silence on WLFI Futures Controversy</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#WLFI token`, `#crypto volatility`, `#Binance perpetual futures`, `#liquidity risk`, `#politically linked crypto`
+**Tags**: `#Saudi Arabia`, `#Abqaiq`, `#oil supply risk`, `#geopolitical risk`, `#civil defense warning`
 
 ---
